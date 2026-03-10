@@ -20,12 +20,13 @@ My current focus is Telegram-first products, market intelligence, and AI systems
 ## Selected Projects
 
 For products without a public repository, I use the live product page as the canonical public link.
+The focus here is on what each product helps users do in practice.
 
 | Project | What it is | Stack | Status | Link |
 | --- | --- | --- | --- | --- |
-| WildLens | Nature identification platform for Telegram-first discovery and field use. | Telegram, AI, automation | active | [Live](https://wildlens.cc) |
-| AI Validator | Business idea validation platform with AI-assisted research and evaluation. | AI, validation, web platform | active | [Live](https://aivalidator.ru) |
-| Tores.ai | Dubai real estate portal with deep analytics, rankings, and market intelligence. | Real estate, analytics, web platform | active | [Live](https://tores.ai) |
+| WildLens | Helps users identify nature in the field through a Telegram-first workflow built for fast capture and practical outdoor use. | Telegram, AI, automation | active | [Live](https://wildlens.cc) |
+| AI Validator | Helps founders pressure-test business ideas with AI-assisted research, structured scoring, and faster early-stage decision making. | AI, validation, web platform | active | [Live](https://aivalidator.ru) |
+| Tores.ai | Helps buyers and investors navigate Dubai real estate through analytics, rankings, and clearer market-level comparisons. | Real estate, analytics, web platform | active | [Live](https://tores.ai) |
 
 
 ## Writing / Links / Elsewhere
